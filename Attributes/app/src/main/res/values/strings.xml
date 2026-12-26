@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Attributes</string>
-    <string name="sample_text">Sample Text</string>
+    <string name="app_name">Атрибуты</string>
+    <string name="sample_text">Пример текста</string>
     <string name="black_text">ЧЕРНЫЙ ТЕКСТ</string>
     <string name="red_text">КРАСНЫЙ ТЕКСТ</string>
     <string name="size_8sp">РАЗМЕР - 8SP</string>

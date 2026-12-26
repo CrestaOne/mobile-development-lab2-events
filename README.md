@@ -9,7 +9,10 @@
 
 Познакомиться со свойствами и методами (событиями) объектов и их обработчиками,
 логируя процесс их работы. В работе реализованы три самостоятельных приложения
-из задания: **ToastHandler**, **Logging** и **Attributes**.
+из задания. Идентификаторы проектов сохранены по заданию, а отображаемые
+названия и весь пользовательский текст локализованы на русский язык:
+**«Обработчик Toast»** (`ToastHandler`), **«Логирование»** (`Logging`) и
+**«Атрибуты»** (`Attributes`).
 
 ## Требования и средства разработки
 
@@ -26,9 +29,9 @@
 
 | Папка | Приложение | Назначение |
 |---|---|---|
-| `ToastHandler/` | ToastHandler | Обработчик нажатия `OnClickListener` показывает `Toast` с текстом «Кнопка ОК» |
-| `Logging/` | Logging | Ввод текста в `EditText` и запись verbose-сообщений через `android.util.Log` и Timber |
-| `Attributes/` | Attributes | Шесть обработчиков меняют `textColor`, `textSize` и `background` у `EditText` |
+| `ToastHandler/` | Обработчик Toast | Обработчик нажатия `OnClickListener` показывает `Toast` с текстом «Кнопка ОК» |
+| `Logging/` | Логирование | Ввод текста в `EditText` и запись verbose-сообщений через `android.util.Log` и Timber |
+| `Attributes/` | Атрибуты | Шесть обработчиков меняют `textColor`, `textSize` и `background` у `EditText` |
 | `docs/` | — | Скриншоты с эмулятора и сохранённый вывод logcat |
 
 Каждый проект можно открыть в Android Studio как отдельный каталог. Исходники
@@ -45,7 +48,7 @@ Attributes/app/src/main/java/com/example/attributes/MainActivity.kt
 Каталоги сборки и локальные файлы IDE исключены из репозитория через
 `.gitignore`.
 
-## 1. ToastHandler — событие нажатия и Toast
+## 1. Обработчик Toast (проект `ToastHandler`) — событие нажатия
 
 В `activity_main.xml` создан вертикальный `LinearLayout` с кнопкой
 `@+id/button_ok`, текстом «ОК» и фиолетовым фоном. В `MainActivity.onCreate`
@@ -63,9 +66,9 @@ button.setOnClickListener {
 кнопка нажата, после чего на скриншоте видно всплывающее сообщение
 «Кнопка ОК».
 
-<img src="docs/screenshots/ToastHandler.png" width="300" alt="ToastHandler: после нажатия ОК показан Toast «Кнопка ОК»">
+<img src="docs/screenshots/ToastHandler.png" width="300" alt="Обработчик Toast: после нажатия кнопки показано всплывающее сообщение «Кнопка ОК»">
 
-## 2. Logging — логирование через Log и Timber
+## 2. Логирование (проект `Logging`) — Log и Timber
 
 На вертикальной линейной компоновке расположены пустой `EditText`
 (`@+id/editText`) и две кнопки:
@@ -109,12 +112,12 @@ logcat:
 [docs/logs/logcat_Logging.txt](docs/logs/logcat_Logging.txt).
 Скриншот экрана с введённым текстом и обеими кнопками:
 
-<img src="docs/screenshots/Logging.png" width="300" alt="Logging: поле с текстом Log and Timber и кнопки логирования">
+<img src="docs/screenshots/Logging.png" width="300" alt="Логирование: поле с тестовым текстом и кнопки записи журнала">
 
-## 3. Attributes — изменение атрибутов EditText
+## 3. Атрибуты (проект `Attributes`) — изменение свойств `EditText`
 
 В корневом вертикальном `LinearLayout` находятся `EditText` с текстом
-`Sample Text` и шесть кнопок, расположенных в два столбца и три ряда.
+«Пример текста» и шесть кнопок, расположенных в два столбца и три ряда.
 Исходно текст белый на белом фоне, поэтому на экране видны только поле и его
 серая линия; после изменения цвета текст становится видимым.
 
@@ -140,21 +143,21 @@ findViewById<Button>(R.id.button_yellow_background).setOnClickListener {
 
 Все шесть обработчиков проверены на эмуляторе. На итоговом скриншоте после
 нажатий «КРАСНЫЙ ТЕКСТ», «РАЗМЕР - 24SP» и «ЖЁЛТЫЙ ФОН» поле содержит красный
-`Sample Text` увеличенного размера на жёлтом фоне:
+«Пример текста» увеличенного размера на жёлтом фоне:
 
-<img src="docs/screenshots/Attributes_yellow_background.png" width="300" alt="Attributes: результат — красный текст 24sp на жёлтом фоне">
+<img src="docs/screenshots/Attributes_yellow_background.png" width="300" alt="Атрибуты: результат — красный текст 24sp на жёлтом фоне">
 
-### Скриншоты всех состояний Attributes
+### Скриншоты всех состояний приложения «Атрибуты»
 
 | Состояние | Скриншот |
 |---|---|
-| Исходное: белый текст на белом фоне | <img src="docs/screenshots/Attributes_initial.png" width="220" alt="Attributes: исходный экран"> |
-| После «ЧЁРНЫЙ ТЕКСТ» | <img src="docs/screenshots/Attributes_black_text.png" width="220" alt="Attributes: чёрный текст"> |
-| После «КРАСНЫЙ ТЕКСТ» | <img src="docs/screenshots/Attributes_red_text.png" width="220" alt="Attributes: красный текст"> |
-| После «РАЗМЕР - 8SP» | <img src="docs/screenshots/Attributes_size_8sp.png" width="220" alt="Attributes: текст уменьшен до 8sp"> |
-| После «РАЗМЕР - 24SP» | <img src="docs/screenshots/Attributes_size_24sp.png" width="220" alt="Attributes: текст увеличен до 24sp"> |
-| После «БЕЛЫЙ ФОН» | <img src="docs/screenshots/Attributes_white_background.png" width="220" alt="Attributes: белый фон, красный текст 24sp"> |
-| После «ЖЁЛТЫЙ ФОН» | <img src="docs/screenshots/Attributes_yellow_background.png" width="220" alt="Attributes: жёлтый фон, красный текст 24sp"> |
+| Исходное: белый текст на белом фоне | <img src="docs/screenshots/Attributes_initial.png" width="220" alt="Атрибуты: исходный экран с невидимым текстом"> |
+| После «ЧЁРНЫЙ ТЕКСТ» | <img src="docs/screenshots/Attributes_black_text.png" width="220" alt="Атрибуты: чёрный текст"> |
+| После «КРАСНЫЙ ТЕКСТ» | <img src="docs/screenshots/Attributes_red_text.png" width="220" alt="Атрибуты: красный текст"> |
+| После «РАЗМЕР - 8SP» | <img src="docs/screenshots/Attributes_size_8sp.png" width="220" alt="Атрибуты: текст уменьшен до 8sp"> |
+| После «РАЗМЕР - 24SP» | <img src="docs/screenshots/Attributes_size_24sp.png" width="220" alt="Атрибуты: текст увеличен до 24sp"> |
+| После «БЕЛЫЙ ФОН» | <img src="docs/screenshots/Attributes_white_background.png" width="220" alt="Атрибуты: белый фон, красный текст 24sp"> |
+| После «ЖЁЛТЫЙ ФОН» | <img src="docs/screenshots/Attributes_yellow_background.png" width="220" alt="Атрибуты: жёлтый фон, красный текст 24sp"> |
 
 При проверке также измерены границы текста: высота области `EditText`
 уменьшилась со 118 px до 84 px после 8 sp и увеличилась до 140 px после 24 sp.
@@ -204,9 +207,9 @@ adb shell am start -n com.example.attributes/.MainActivity
 | `Logging: assembleDebug` | BUILD SUCCESSFUL |
 | `Attributes: assembleDebug` | BUILD SUCCESSFUL |
 | `aapt dump badging` для всех APK | `sdkVersion:'26'`, `targetSdkVersion:'34'`, `compileSdkVersion='37'` |
-| ToastHandler на эмуляторе Android 8.0 | Нажатие «ОК» показывает Toast «Кнопка ОК» (см. скриншот) |
-| Logging на эмуляторе Android 8.0 | В logcat есть `V From EditText: Log and Timber` и `V MainActivity: Log and Timber` |
-| Attributes на эмуляторе Android 8.0 | Проверены все 6 кнопок; цвета, размеры и фон изменяются (см. таблицу состояний) |
+| Обработчик Toast на эмуляторе Android 8.0 | Нажатие «ОК» показывает Toast «Кнопка ОК» (см. скриншот) |
+| Логирование на эмуляторе Android 8.0 | В logcat есть `V From EditText: Log and Timber` и `V MainActivity: Log and Timber` |
+| Атрибуты на эмуляторе Android 8.0 | Проверены все 6 кнопок; цвета, размеры и фон изменяются (см. таблицу состояний) |
 
 Скриншоты получены непосредственно с эмулятора Android 8.0.0 (API 26) после
 установки итоговых сборок.

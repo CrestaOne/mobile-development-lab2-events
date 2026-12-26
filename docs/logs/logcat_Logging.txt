@@ -1,22 +1,22 @@
 --------- beginning of main
-12-26 07:21:46.051  4102  4102 I zygote64: Late-enabling -Xcheck:jni
-12-26 07:21:46.061  4102  4102 W zygote64: Unexpected CPU variant for X86 using defaults: x86_64
-12-26 07:21:46.226  4102  4119 D OpenGLRenderer: HWUI GL Pipeline
-12-26 07:21:46.292  4102  4119 D         : HostConnection::get() New Host Connection established 0x709bfe24f5c0, tid 4119
-12-26 07:21:46.305  4102  4119 I OpenGLRenderer: Initialized EGL, version 1.4
-12-26 07:21:46.305  4102  4119 D OpenGLRenderer: Swap behavior 1
-12-26 07:21:46.312  4102  4119 D EGL_emulation: eglCreateContext: 0x709c0a7b1960: maj 2 min 0 rcv 2
-12-26 07:21:46.314  4102  4119 D EGL_emulation: eglMakeCurrent: 0x709c0a7b1960: ver 2 0 (tinfo 0x709bfe3ff080)
-12-26 07:21:46.348  4102  4119 D EGL_emulation: eglMakeCurrent: 0x709c0a7b1960: ver 2 0 (tinfo 0x709bfe3ff080)
-12-26 07:21:46.948  4102  4102 I Choreographer: Skipped 36 frames!  The application may be doing too much work on its main thread.
-12-26 07:21:50.102  4102  4107 I zygote64: Do partial code cache collection, code=29KB, data=24KB
-12-26 07:21:50.102  4102  4107 I zygote64: After code cache collection, code=29KB, data=24KB
-12-26 07:21:50.102  4102  4107 I zygote64: Increasing code cache capacity to 128KB
-12-26 07:21:50.845  4102  4107 I zygote64: Do partial code cache collection, code=61KB, data=49KB
-12-26 07:21:50.845  4102  4107 I zygote64: After code cache collection, code=61KB, data=49KB
-12-26 07:21:50.845  4102  4107 I zygote64: Increasing code cache capacity to 256KB
-12-26 07:22:00.711  4102  4102 V From EditText: Log and Timber
-12-26 07:22:01.237  4102  4107 I zygote64: Compiler allocated 6MB to compile void android.view.ViewRootImpl.performTraversals()
-12-26 07:22:01.897  4102  4102 V MainActivity: Log and Timber
-12-26 07:22:01.910  4102  4107 I zygote64: Do full code cache collection, code=125KB, data=100KB
-12-26 07:22:01.910  4102  4107 I zygote64: After code cache collection, code=117KB, data=79KB
+12-26 08:53:17.543  3321  3321 I zygote64: Late-enabling -Xcheck:jni
+12-26 08:53:17.551  3321  3321 W zygote64: Unexpected CPU variant for X86 using defaults: x86_64
+12-26 08:53:17.732  3321  3338 D OpenGLRenderer: HWUI GL Pipeline
+12-26 08:53:17.784  3321  3338 D         : HostConnection::get() New Host Connection established 0x73fb831a9920, tid 3338
+12-26 08:53:17.787  3321  3338 I OpenGLRenderer: Initialized EGL, version 1.4
+12-26 08:53:17.787  3321  3338 D OpenGLRenderer: Swap behavior 1
+12-26 08:53:17.793  3321  3338 D EGL_emulation: eglCreateContext: 0x73fb90db1be0: maj 2 min 0 rcv 2
+12-26 08:53:17.808  3321  3338 D EGL_emulation: eglMakeCurrent: 0x73fb90db1be0: ver 2 0 (tinfo 0x73fb82fa0e20)
+12-26 08:53:17.853  3321  3338 D EGL_emulation: eglMakeCurrent: 0x73fb90db1be0: ver 2 0 (tinfo 0x73fb82fa0e20)
+12-26 08:53:18.448  3321  3321 I Choreographer: Skipped 37 frames!  The application may be doing too much work on its main thread.
+12-26 08:53:21.860  3321  3326 I zygote64: Do partial code cache collection, code=29KB, data=25KB
+12-26 08:53:21.860  3321  3326 I zygote64: After code cache collection, code=29KB, data=25KB
+12-26 08:53:21.860  3321  3326 I zygote64: Increasing code cache capacity to 128KB
+12-26 08:53:23.116  3321  3326 I zygote64: Do partial code cache collection, code=61KB, data=49KB
+12-26 08:53:23.116  3321  3326 I zygote64: After code cache collection, code=61KB, data=49KB
+12-26 08:53:23.116  3321  3326 I zygote64: Increasing code cache capacity to 256KB
+12-26 08:53:24.503  3321  3321 V From EditText: Log and Timber
+12-26 08:53:25.583  3321  3321 V MainActivity: Log and Timber
+12-26 08:53:25.745  3321  3326 I zygote64: Compiler allocated 6MB to compile void android.view.ViewRootImpl.performTraversals()
+12-26 08:53:25.886  3321  3326 I zygote64: Do full code cache collection, code=125KB, data=100KB
+12-26 08:53:25.886  3321  3326 I zygote64: After code cache collection, code=117KB, data=77KB
